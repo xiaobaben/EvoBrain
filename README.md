@@ -212,15 +212,14 @@ EvoBrain/
 
 <h2 id="citation">📚 Citation</h2>
 
-If you use EvoBrain in your research, please cite the [ICLR 2027 paper](https://openreview.net/forum?id=n6UYUuQcyI).
+If you use EvoBrain in your research, please cite the [arXiv preprint](https://arxiv.org/abs/2606.01767).
 
 ```bibtex
-@inproceedings{zhou2027evobrain,
-  title     = {{EvoBrain}: Continual Learning of {EEG} Foundation Models Across Heterogeneous {BCI} Tasks},
-  author    = {Zhou, Yangxuan and Zhao, Sha and Wang, Jiquan and Liu, Chenyu and Li, Shijian and Pan, Gang},
-  booktitle = {International Conference on Learning Representations},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=n6UYUuQcyI}
+@article{zhou2026evobrain,
+  title={EvoBrain: Continual Learning of EEG Foundation Models Across Heterogeneous BCI Tasks},
+  author={Zhou, Yangxuan and Zhao, Sha and Wang, Jiquan and Li, Shijian and Pan, Gang},
+  journal={arXiv preprint arXiv:2606.01767},
+  year={2026}
 }
 ```
 
