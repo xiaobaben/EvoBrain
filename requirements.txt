@@ -1,0 +1,10 @@
+torch>=2.2
+numpy
+scipy
+scikit-learn
+einops
+lmdb
+tqdm
+mne
+h5py
+openpyxl

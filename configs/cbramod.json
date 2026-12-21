@@ -1,0 +1,4 @@
+{
+  "checkpoint": "cbramod_pretrained_weights.pth",
+  "backbone_lr": 2e-06
+}

@@ -1,0 +1,5 @@
+{
+  "checkpoint": "DeeperBrain.pth",
+  "backbone_lr": 2e-06,
+  "isruc_backbone_lr": 5e-05
+}

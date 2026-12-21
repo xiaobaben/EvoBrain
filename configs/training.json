@@ -1,0 +1,22 @@
+{
+  "epochs": 20,
+  "batch_sizes": {
+    "ISRUC": 16,
+    "other": 32
+  },
+  "classifier_lr": 0.0005,
+  "prototype_lr": 0.001,
+  "weight_decay": 0.05,
+  "betas": [
+    0.5,
+    0.99
+  ],
+  "dropout": 0.1,
+  "clip_value": 0.5,
+  "label_smoothing": 0.1,
+  "lambda_ce": 0.1,
+  "lambda_retain": 0.5,
+  "transfer_cov_w": 0.3,
+  "spectral_strength": 1,
+  "NS_initial": 5
+}

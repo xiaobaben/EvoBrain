@@ -1,0 +1,4 @@
+{
+  "checkpoint": "CSBrain.pth",
+  "backbone_lr": 1e-05
+}

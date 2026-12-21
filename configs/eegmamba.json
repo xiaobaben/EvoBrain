@@ -1,0 +1,4 @@
+{
+  "checkpoint": "pretrained_EEGMamba.pth",
+  "backbone_lr": 2e-06
+}
