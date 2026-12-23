@@ -142,11 +142,9 @@ The [loader](datasets/loader.py) preserves the ISRUC signal scale and divides ot
 <h3 id="training">4. Train and evaluate</h3>
 
 ```bash
-python main.py --backbone cbramod --order 1 --seed 432 --cuda 0 \
+python main.py --backbone cbramod --order 1 --cuda 0 \
   --data-dir data --weights-dir pretrained_weights --output-dir runs
 ```
-
-The Order 1 runs used seeds `432` for CBraMod, `963` for CSBrain and `4321` for DeeperBrain.
 
 The order numbers follow the main paper. The directory spelling of PhysioNet-MI is `Physionet-MI`.
 
